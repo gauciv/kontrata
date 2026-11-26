@@ -9,7 +9,7 @@ Gemini in the cloud.
 
 **Try it:** https://kontrata-hybrid.web.app · Entry for #BuildHybridAI 2026
 
-![Kontrata](docs/brand/thumbnail.png)
+![Kontrata](.github/banner.png)
 
 ## How the "Airlock" works
 
